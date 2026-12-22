@@ -185,7 +185,33 @@
     var P = window.GA_PROJECTS, N = P.length;
     var strip = $('.strip', home), track = $('.track', home), open = $('.open', home), tk = $$('.ticks i', home);
     var cur = -1;
+    var runIntro = function () {
+        home.classList.add('intro');
+        var ld = el('div', 'load', '<b>0</b>'); ld.setAttribute('aria-hidden', 'true'); doc.body.appendChild(ld);
+        var nb = $('b', ld), t0 = Date.now(), dur = 1250;
+        (function count() {
+          var q = Math.min(1, (Date.now() - t0) / dur), v = Math.round(100 * (1 - Math.pow(1 - q, 2.2)));
+          nb.textContent = v;
+          if (q < 1) window.requestAnimationFrame(count);
+          else window.setTimeout(function () { ld.classList.add('done'); window.setTimeout(function () { if (ld.parentNode) ld.parentNode.removeChild(ld); }, 1100); }, 180);
+        })();
+        try { sessionStorage.setItem('ga-seen', '1'); } catch (z) {}
+    };
     window.addEventListener('pageshow', function (e) { if (e.persisted) { home.classList.remove('leaving'); open.classList.remove('leave'); } });
+    if (!canHover) {
+      var seenM = false; try { seenM = !!sessionStorage.getItem('ga-seen'); } catch (z) {}
+      if (/[?&]intro\b/.test(location.search)) seenM = false;
+      if (!reduce && !seenM && !arrived && !location.hash) runIntro();
+      $$('.list a', home).forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+          e.preventDefault();
+          var li = a.parentNode; li.classList.add('tap');
+          window.setTimeout(function () { location.href = a.href; }, reduce ? 0 : 240);
+        });
+      });
+      window.addEventListener('pageshow', function (e) { if (e.persisted) $$('.list li.tap', home).forEach(function (l) { l.classList.remove('tap'); }); });
+    }
     if (canHover) {
       open.innerHTML = '<a class="peek p" href="#" aria-label="Previous project"><img alt="" src=""></a><a class="peek n" href="#" aria-label="Next project"><img alt="" src=""></a>' +
         '<p class="sr" role="status"></p><div class="big l" aria-hidden="true"></div><figure class="frame"></figure><div class="big r" aria-hidden="true"></div>' +
@@ -398,16 +424,7 @@
       if (bi >= 0) { }
       else if (hash) { P.forEach(function (p, i) { if (p.slug === hash) { show(i, arrived ? 'instant' : 'instant'); } }); }
       else if (!reduce && !seen && !arrived) {
-        home.classList.add('intro');
-        var ld = el('div', 'load', '<b>0</b>'); ld.setAttribute('aria-hidden', 'true'); doc.body.appendChild(ld);
-        var nb = $('b', ld), t0 = Date.now(), dur = 1250;
-        (function count() {
-          var q = Math.min(1, (Date.now() - t0) / dur), v = Math.round(100 * (1 - Math.pow(1 - q, 2.2)));
-          nb.textContent = v;
-          if (q < 1) window.requestAnimationFrame(count);
-          else window.setTimeout(function () { ld.classList.add('done'); window.setTimeout(function () { if (ld.parentNode) ld.parentNode.removeChild(ld); }, 1100); }, 180);
-        })();
-        try { sessionStorage.setItem('ga-seen', '1'); } catch (z) {}
+        runIntro();
       }
     }
   }

@@ -181,9 +181,17 @@ def media_html(c,l,name,type_,depth,cap):
         if n<=3 and landscape>=0.8:
             cells=''.join('<figure class="fig"><img src="%s%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></figure>'%(r,x['src'],E(alt(i)),x['w'],x['h']) if x['type']=='img' else '<figure class="fig"><video data-loop muted loop playsinline preload="none" poster="%s%s"><source src="%s%s" type="video/mp4"></video></figure>'%(r,x['poster'],r,x['src']) for i,x in enumerate(l))
             return f'<div class="blk"><div class="grid{n}">{cells}</div></div>'
+        wstyle=''
         cls='wall stag'+(' w45' if statistics.median([x['w']/x['h'] for x in l])>=0.7 else '')
-        if name=='Doctissimo': cls='wall uni'
+        _rs=[x['w']/x['h'] for x in l]
+        if name=='Doctissimo': cls='wall uni'; wstyle=' style="--c:6;--ct:3;--cm:3"'
+        elif max(_rs)-min(_rs)<0.02 and n>=4:
+            _c=next((c for c in (4,5,3,6) if n%c==0),0)
+            if _c:
+                _cm=2 if n%2==0 else (3 if n%3==0 else 2)
+                cls='wall uni'; wstyle=' style="--c:%d;--ct:%d;--cm:%d"'%(_c,min(_c,3),_cm)
     else:
+        wstyle=''
         cls='wall vid'+(' h' if all(k=='l' for k in kinds) else '')+(' few' if n<=3 and not all(k=='l' for k in kinds) else '')
     tiles=''
     for i,x in enumerate(l):
@@ -196,7 +204,7 @@ def media_html(c,l,name,type_,depth,cap):
         else:
             sm=x.get('small') or x['src']
             tiles+=f'<a class="{tcls}" style="--r:{x["w"]/x["h"]:.4f};aspect-ratio:{x["w"]}/{x["h"]};--pt:{x["h"]/x["w"]*100:.2f}%" href="{r}{x["src"]}" aria-label="Open: {E(alt(i))}"><img src="{r}{sm}" alt="{E(alt(i))}" width="{x["w"]}" height="{x["h"]}" loading="lazy" decoding="async"></a>'
-    return f'<div class="blk"><div class="{cls}" data-wall>{js}{tiles}</div></div>'
+    return f'<div class="blk"><div class="{cls}"{wstyle} data-wall>{js}{tiles}</div></div>'
 def project_page(i):
     key,slug,name,type_,big,sub,meta,hl=P[i]
     items=json.load(open('sb_%s.json'%key))
@@ -244,12 +252,16 @@ def project_page(i):
     ld=json.dumps({"@context":"https://schema.org","@type":"CreativeWork","name":'%s, %s'%(name,type_),"author":{"@type":"Person","name":"Gautier Amory"},"description":sub},ensure_ascii=False)
     lt,rt=big
     nn=max(len(lt),len(rt),2)
+    ml,mr=lt,rt
+    if lt==rt:
+        _w=name.replace('-',' ').upper().split(); ml=' '.join(_w[:-1]) or lt; mr=_w[-1]
+    OLDSP='<span class="old">(OLD)</span>' if key in OLDK else ''
     rows=''.join('<div><span class="k">%s</span><dt>%s</dt><dd>%s</dd></div>'%(chr(65+k),E(x),E(y)) for k,(x,y) in enumerate(meta[:4]))
     back='<a class="back" href="%s#%s"><i>&times;</i><span>Projects</span></a>'%(r,slug)
     ld=json.dumps({"@context":"https://schema.org","@type":"CreativeWork","name":'%s, %s'%(name,type_),"author":{"@type":"Person","name":"Gautier Amory"},"description":sub},ensure_ascii=False)
     h=head('%s, %s | Gautier Amory'%(name,type_),'%s. %s by Gautier Amory, art director and motion designer near Annecy.'%(sub,type_),d,path='work/%s/'%slug)
     h+=header(d,'work').replace('__TICKS__',back)
-    h+=f'''<main id="main"><section class="phero stg" style="--n:{nn};--len:{len(name)}"><h1 class="pname">{E(name)}</h1><div class="big l" data-t="{E(lt)}" aria-hidden="true">{E(lt)}</div><figure class="frame"><img class="cur" src="{r}img/thumb-{key}.jpg?v={BUILD}" alt="{E(name)}, {E(type_)}"></figure><div class="big r" data-t="{E(rt)}"{" data-old=1" if key in OLDK else ""} aria-hidden="true">{E(rt)}</div><dl class="pi-l">{rows}</dl><p class="pi-r">{E(sub)}</p><a class="expl" href="#content"><span class="u">Explore</span><i class="ln"></i><b>+</b></a></section>
+    h+=f'''<main id="main"><section class="phero stg" style="--n:{nn};--len:{len(name)};--ml:{max(len(ml),len(mr),3)}"><h1 class="pname" aria-label="{E(name)}"><span>{E(ml)}</span> <span>{E(mr)}</span>{OLDSP}</h1><div class="big l" data-t="{E(lt)}" aria-hidden="true">{E(lt)}</div><figure class="frame"><img class="cur" src="{r}img/thumb-{key}.jpg?v={BUILD}" alt="{E(name)}, {E(type_)}"></figure><div class="big r" data-t="{E(rt)}"{" data-old=1" if key in OLDK else ""} aria-hidden="true">{E(rt)}</div><dl class="pi-l">{rows}</dl><p class="pi-r">{E(sub)}</p><a class="expl" href="#content"><span class="u">Explore</span><i class="ln"></i><b>+</b></a></section>
 <div id="content" class="pj">
 {body}
 <nav class="pn" aria-label="Projects">{pn(prv,"p","Previous")}{pn(nxt,"n","Next")}</nav></div></main>
