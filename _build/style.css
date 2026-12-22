@@ -407,9 +407,8 @@ html.bk .strip,html.bk .ticks,html.bk .hint{opacity:0}
 @media (max-width:860px){.about .ph{height:calc(var(--vh) * .75);min-height:360px}.about .ph img{object-position:center 18%}}
 
 @media (max-width:899px),(hover:none){
- .list li{position:relative}
- .list li::before,.list li::after{content:"";position:absolute;left:0;right:0;height:2px;background:var(--blue-soft);transform:scaleX(0);transform-origin:left;transition:transform .38s cubic-bezier(.16,1,.3,1);pointer-events:none}
- .list li::before{top:-1px}.list li::after{bottom:-1px}
- .list li.tap::before,.list li.tap::after{transform:scaleX(1)}
- .list li.tap .nm{color:var(--blue-soft);transition:color .3s}
+ .list li{position:relative;transition:background-color .28s ease}
+ .list li.tap{background:var(--blue)}
+ .list li.tap .nm,.list li.tap .n,.list li.tap .ty{color:#fff;transition:color .28s}
+ .list a:active{background:transparent}
 }

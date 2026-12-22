@@ -207,7 +207,7 @@
           if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
           e.preventDefault();
           var li = a.parentNode; li.classList.add('tap');
-          window.setTimeout(function () { location.href = a.href; }, reduce ? 0 : 420);
+          window.setTimeout(function () { location.href = a.href; }, reduce ? 0 : 380);
         });
       });
       window.addEventListener('pageshow', function (e) { if (e.persisted) $$('.list li.tap', home).forEach(function (l) { l.classList.remove('tap'); }); });
