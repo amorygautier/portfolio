@@ -1,0 +1,97 @@
+[
+ {
+  "type": "txt",
+  "text": "This is a campaign I worked on with a creative team for Crédit Agricole. 💸"
+ },
+ {
+  "type": "txt",
+  "text": "We first « tried » our new artistic direction on a small campaign on a card in collaboration with Globe Trotter. It has been published in several small cities in France, and later in the whole country. Later on, we created the national campaign for Crédit Agricole . And, when christmas arrived, we adapted it to a new activation in Collaboration with Disney , on the new film « Soul » ! 🎶"
+ },
+ {
+  "type": "img",
+  "src": "img/credit-agricole-01.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/credit-agricole-01-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/credit-agricole-02.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/credit-agricole-02-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/credit-agricole-03.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/credit-agricole-03-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "txt",
+  "text": "we made 3 big steps."
+ },
+ {
+  "type": "txt",
+  "text": "1st , we created a small campaign on the Globe Trotter card. 2nd , we launched the national campaign. 3rd , we adapted it to new offre for christmas in collaboration with Disney and the movie « Soul »."
+ },
+ {
+  "type": "img",
+  "src": "img/credit-agricole-04.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/credit-agricole-04-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/credit-agricole-05.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/credit-agricole-05-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/credit-agricole-06.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/credit-agricole-06-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "txt",
+  "text": "social media."
+ },
+ {
+  "type": "txt",
+  "text": "We adapted the campagne for social media and created content to post on their accounts . We also made some content to explain the offer of the Globe Trotter card."
+ },
+ {
+  "type": "yt",
+  "file": "10-credit-agricole-campagne-360-02.mp4",
+  "poster": "img/credit-agricole-v07.jpg",
+  "w": 1080,
+  "h": 1350,
+  "dur": 35.0
+ },
+ {
+  "type": "yt",
+  "file": "10-credit-agricole-campagne-360-01.mp4",
+  "poster": "img/credit-agricole-v08.jpg",
+  "w": 1080,
+  "h": 1350,
+  "dur": 15.0
+ },
+ {
+  "type": "loop",
+  "src": "media/credit-agricole-v09.mp4",
+  "poster": "img/credit-agricole-v09.jpg",
+  "w": 720,
+  "h": 900
+ }
+]

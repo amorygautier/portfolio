@@ -1,0 +1,46 @@
+[
+ {
+  "type": "txt",
+  "text": "Citroën C3 YOU! - TV Film"
+ },
+ {
+  "type": "img",
+  "src": "img/citroen-01.jpg",
+  "w": 1800,
+  "h": 1012,
+  "small": "img/citroen-01-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "txt",
+  "text": "CHALLENGE: Create a TV film that showcases the C3 YOU!'s accessibility and unique style, making the car aspirational yet attainable for a broad audience. ROLE: Art Direction (BETC)"
+ },
+ {
+  "type": "txt",
+  "text": "Creative Development"
+ },
+ {
+  "type": "txt",
+  "text": "PROCESS & SOLUTION: Collaborated with copywriter to develop multiple script options and visual moodboards. Once creative direction was validated, I created detailed sketches and storyboards to establish the visual narrative before coordinating pre-production for the shoot. The final TV film celebrates the C3 YOU!'s distinctive personality and democratic positioning, balancing style aspiration with everyday accessibility."
+ },
+ {
+  "type": "img",
+  "src": "img/citroen-02.jpg",
+  "w": 1247,
+  "h": 1080,
+  "small": "img/citroen-02-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "yt",
+  "file": "03-citroen-film.mp4",
+  "poster": "img/citroen-v03.jpg",
+  "w": 1920,
+  "h": 1080,
+  "dur": 25.1
+ },
+ {
+  "type": "txt",
+  "text": "the spot"
+ }
+]

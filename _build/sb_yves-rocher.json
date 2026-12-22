@@ -1,0 +1,67 @@
+[
+ {
+  "type": "txt",
+  "text": "During my sandwich-course at BETC Fullsix I had the opportunity to work on a pitch for Yves Rocher . 💄"
+ },
+ {
+  "type": "txt",
+  "text": "We created a new graphic identity for the brand . I mainly worked on social media assets, but also on some prints."
+ },
+ {
+  "type": "img",
+  "src": "img/yves-rocher-01.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/yves-rocher-01-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/yves-rocher-02.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/yves-rocher-02-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/yves-rocher-03.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/yves-rocher-03-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "txt",
+  "text": "Digital Here is some of the content I created for the brand’s social media (Instagram mainly). We really wanted to focus on the purity of the ingredients, for both health and beauty products! 💅"
+ },
+ {
+  "type": "loop",
+  "src": "media/yves-rocher-v04.mp4",
+  "poster": "img/yves-rocher-v04.jpg",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "type": "loop",
+  "src": "media/yves-rocher-v05.mp4",
+  "poster": "img/yves-rocher-v05.jpg",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "type": "txt",
+  "text": "Print"
+ },
+ {
+  "type": "txt",
+  "text": "I’ve also worked on some prints for the campaign in close collaboration with other teams to keep the visuals graphically consistent."
+ },
+ {
+  "type": "loop",
+  "src": "media/yves-rocher-v06.mp4",
+  "poster": "img/yves-rocher-v06.jpg",
+  "w": 720,
+  "h": 900
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "type": "txt",
+  "text": "Hello there! 👋🏻 Here is my (still young) journey as an Art Director. scroll it all to know more about me! 👇🏻"
+ },
+ {
+  "type": "img",
+  "src": "img/showreel-01.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/showreel-01-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/showreel-02.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/showreel-02-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/showreel-03.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/showreel-03-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/showreel-04.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/showreel-04-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/showreel-05.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/showreel-05-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/showreel-06.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/showreel-06-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "yt",
+  "file": "15-showreel.mp4",
+  "poster": "img/showreel-v07.jpg",
+  "w": 1920,
+  "h": 1080,
+  "dur": 54.8
+ },
+ {
+  "type": "txt",
+  "text": "showreel"
+ }
+]

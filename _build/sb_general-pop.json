@@ -1,0 +1,60 @@
+[
+ {
+  "type": "txt",
+  "text": "I had the opportunity to work for General Pop, to create an Instagram account teasing live concerts! 🎤"
+ },
+ {
+  "type": "txt",
+  "text": "First we wanted to tease the artist , making our community guess. After that, we realeased the name of the artist and a short video about his/her music! 🎶"
+ },
+ {
+  "type": "txt",
+  "text": "An then, we created a program to tell our community a certain info about the artist that no one knows (but should!) ⁉️"
+ },
+ {
+  "type": "img",
+  "src": "img/general-pop-01.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/general-pop-01-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/general-pop-02.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/general-pop-02-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "loop",
+  "src": "media/general-pop-03.mp4",
+  "poster": "img/general-pop-03.jpg",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "type": "img",
+  "src": "img/general-pop-04.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/general-pop-04-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/general-pop-05.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/general-pop-05-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "loop",
+  "src": "media/general-pop-06.mp4",
+  "poster": "img/general-pop-06.jpg",
+  "w": 720,
+  "h": 900
+ }
+]

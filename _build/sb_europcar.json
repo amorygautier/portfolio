@@ -1,0 +1,74 @@
+[
+ {
+  "type": "txt",
+  "text": "I worked for Europcar on one of my first TV commercial! I also worked on several social media content."
+ },
+ {
+  "type": "img",
+  "src": "img/europcar-01.jpg",
+  "w": 1080,
+  "h": 1080,
+  "small": "img/europcar-01-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "img",
+  "src": "img/europcar-02.jpg",
+  "w": 1080,
+  "h": 1080,
+  "small": "img/europcar-02-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "img",
+  "src": "img/europcar-03.jpg",
+  "w": 1080,
+  "h": 1080,
+  "small": "img/europcar-03-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "img",
+  "src": "img/europcar-04.jpg",
+  "w": 1800,
+  "h": 887,
+  "small": "img/europcar-04-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "txt",
+  "text": "I worked on Europcar social media for a while. We, the copyrighter and myself, created different types of posts ."
+ },
+ {
+  "type": "txt",
+  "text": "As an exemple, here is the « Fake or fact? » segment : a content that gives the brand the opportunity to react to a general thought and explain why it is true or not 💡"
+ },
+ {
+  "type": "txt",
+  "text": "I also worked on several TV and SoMe films ."
+ },
+ {
+  "type": "txt",
+  "text": "This project was quite challenging because it was just after the pandemic , and the images had already been filmed. Thus we had to create another movie, with a different story that originally with the same content."
+ },
+ {
+  "type": "txt",
+  "text": "Despite this challenging difficulty, we managed to create something that carry the message of the client. 🎬"
+ },
+ {
+  "type": "yt",
+  "file": "14-europcar-film-01.mp4",
+  "poster": "img/europcar-v05.jpg",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.1
+ },
+ {
+  "type": "yt",
+  "file": "14-europcar-film-02.mp4",
+  "poster": "img/europcar-v06.jpg",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.1
+ }
+]

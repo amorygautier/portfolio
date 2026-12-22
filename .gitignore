@@ -1,0 +1,9 @@
+# Dossiers de travail lourds, inutiles pour le site
+YOUTUBE_A_ENVOYER/
+BOUCLES_SANS_SON_SUR_LE_SITE/
+_build/*.zip
+_build/*.bak.*
+_build/x_*/
+_build/patch*.py
+.DS_Store
+_source/

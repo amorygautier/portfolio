@@ -1,0 +1,239 @@
+[
+ {
+  "type": "txt",
+  "text": "my main skill is content creation on social media. So here is what i do best!"
+ },
+ {
+  "type": "img",
+  "src": "img/overall-01.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-01-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-02.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-02-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-03.jpg",
+  "w": 1800,
+  "h": 887,
+  "small": "img/overall-03-s.jpg",
+  "sw": 800
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-04.mp4",
+  "poster": "img/overall-04.jpg",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-05.mp4",
+  "poster": "img/overall-05.jpg",
+  "w": 404,
+  "h": 720
+ },
+ {
+  "type": "img",
+  "src": "img/overall-06.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-06-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-07.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-07-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-08.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-08-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-09.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-09-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-10.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-10-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-11.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-11-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-12.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-12-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-13.mp4",
+  "poster": "img/overall-13.jpg",
+  "w": 720,
+  "h": 1280
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-14.mp4",
+  "poster": "img/overall-14.jpg",
+  "w": 720,
+  "h": 900
+ },
+ {
+  "type": "img",
+  "src": "img/overall-15.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-15-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-16.mp4",
+  "poster": "img/overall-16.jpg",
+  "w": 720,
+  "h": 1280
+ },
+ {
+  "type": "img",
+  "src": "img/overall-17.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-17-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-18.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-18-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-19.mp4",
+  "poster": "img/overall-19.jpg",
+  "w": 720,
+  "h": 1280
+ },
+ {
+  "type": "img",
+  "src": "img/overall-20.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-20-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "loop",
+  "src": "media/overall-21.mp4",
+  "poster": "img/overall-21.jpg",
+  "w": 720,
+  "h": 1280
+ },
+ {
+  "type": "img",
+  "src": "img/overall-22.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-22-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-23.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-23-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-24.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-24-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-25.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-25-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-26.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-26-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-27.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-27-s.jpg",
+  "sw": 449
+ },
+ {
+  "type": "img",
+  "src": "img/overall-28.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-28-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-29.jpg",
+  "w": 1080,
+  "h": 1350,
+  "small": "img/overall-29-s.jpg",
+  "sw": 640
+ },
+ {
+  "type": "img",
+  "src": "img/overall-30.jpg",
+  "w": 1012,
+  "h": 1800,
+  "small": "img/overall-30-s.jpg",
+  "sw": 449
+ }
+]
