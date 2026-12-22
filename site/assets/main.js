@@ -207,7 +207,7 @@
           if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
           e.preventDefault();
           var li = a.parentNode; li.classList.add('tap');
-          window.setTimeout(function () { location.href = a.href; }, reduce ? 0 : 240);
+          window.setTimeout(function () { location.href = a.href; }, reduce ? 0 : 420);
         });
       });
       window.addEventListener('pageshow', function (e) { if (e.persisted) $$('.list li.tap', home).forEach(function (l) { l.classList.remove('tap'); }); });
@@ -427,6 +427,30 @@
         runIntro();
       }
     }
+  }
+
+
+  /* mobile : titre de projet sur une ligne si ça rentre, sinon coupé en 2 */
+  var pnm = $('.phero .pname');
+  if (pnm && !canHover) {
+    var fitTitle = function () {
+      var o = $('.o', pnm), t = $('.t', pnm), old = $('.old', pnm);
+      var cs = window.getComputedStyle(pnm.parentNode), avail = pnm.parentNode.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      var cap = window.innerWidth * 0.24;
+      var probe = function (nodes) {
+        var d = doc.createElement('div'); d.className = 'pname'; d.setAttribute('aria-hidden', 'true');
+        d.style.cssText = 'position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;font-size:100px;width:auto;height:auto;clip:auto;overflow:visible';
+        var w = 0; nodes.forEach(function (s) { var sp = doc.createElement('span'); sp.style.display = 'inline-block'; sp.textContent = s; d.appendChild(sp); });
+        pnm.parentNode.appendChild(d); [].forEach.call(d.children, function (c) { w = Math.max(w, c.getBoundingClientRect().width); }); pnm.parentNode.removeChild(d); return w;
+      };
+      var w1 = probe([o.textContent]), s1 = w1 ? 100 * avail / w1 : cap;
+      var parts = $$('.t span', pnm).map(function (s) { return s.textContent; });
+      if (s1 >= 62) { pnm.classList.remove('two'); pnm.style.fontSize = Math.min(cap, s1) + 'px'; }
+      else { var w2 = probe(parts), s2 = w2 ? 100 * avail / w2 : cap; pnm.classList.add('two'); pnm.style.fontSize = Math.min(cap, s2) + 'px'; }
+    };
+    fitTitle();
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(fitTitle);
+    window.addEventListener('resize', fitTitle);
   }
 
   /* ---------- project hero ---------- */
